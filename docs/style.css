@@ -130,3 +130,31 @@ html[lang=kn] :is(h2,.card strong,.card small){line-height:1.65}
 @media(prefers-reduced-motion:reduce){
  :root{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}
 }
+
+/* The pre-visit checklist stays visible even when the rules dialog is closed. */
+.reminder{display:block;width:min(100%,460px);margin:26px 0 0;padding:15px 19px;background:#ebf5ff12;color:#e0eeff;border:1px solid #c0e1ff44;border-left:3px solid #ffda86;border-radius:14px;text-align:left;transition:background .2s}
+.reminder:hover{background:#ebf5ff20}
+.reminder-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:6px;color:white}
+.reminder-head svg{color:#ffda86;width:20px;height:20px}
+.read-all{margin-left:auto;color:#ffe3a6;font-size:.9rem;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+#directionNote{margin:18px 24px 0;padding:13px 16px;background:#eaf3ff;border-radius:12px;color:#124593}
+#rules li::marker{font-weight:600;color:var(--blue)}
+#mapStep{border-top:1px solid var(--line);padding:20px 24px}
+#continueMap{color:white;background:var(--blue);text-align:center}
+#continueMap:hover{background:#0a3b96}
+#photoDescription{margin-top:8px;line-height:1.65;color:#394e6a}
+#photo img{max-height:48dvh}
+#photo .close{position:sticky;float:right;top:12px;margin:12px 12px -56px 0;z-index:1}
+@media(max-width:1050px){.reminder{width:95%}.reminder-head{gap:6px}}
+@media(max-width:730px){
+ .reminder{margin:24px auto 0;width:min(100%,430px);padding:14px 15px}
+ .reminder-head{column-gap:7px}
+ .read-all{font-size:.875rem}
+ #rules .modal-head{padding:12px 17px}
+ #rules ol{padding:6px 18px 0 39px}
+ #directionNote{margin:14px 16px 0}
+ #mapStep{padding:16px}
+ #continueMap{padding:12px}
+ #photo div{padding:18px}
+ #photo h2{font-size:1.3rem}
+}
